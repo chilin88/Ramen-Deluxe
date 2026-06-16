@@ -1,0 +1,171 @@
+*,
+html {
+  font-family:Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/**background-image: https://wallpaperwaifu.com/lifestyle/ramen-shop-live-wallpaper/**/
+body{
+    background-image: url("../images/street.jpg");
+    background-color: black;
+}
+
+/**header**/
+h1{
+    color: rgb(255, 255, 255);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
+}
+
+header p{
+    color: rgb(169, 169, 169);
+    display: flex;
+    justify-content: center;
+}
+
+/**main**/
+#soup {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 38%;
+}
+
+#imgplaceholder{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 34%;
+    width: 170px;
+    height: auto;
+}
+
+#imgplaceholder1{
+    position: absolute;
+    left: 58%;
+    transform: translateX(-50%);
+    top: 40%;
+    width: 100px;
+    height: auto;
+}
+
+#imgplaceholder2{
+    position: absolute;
+    left: 58%;
+    transform: translateX(-50%);
+    top: 38%;
+    width: 100px;
+    height: auto;
+}
+
+#imgplaceholder3{
+    position: absolute;
+    left: 58%;
+    transform: translateX(-50%);
+    top: 38%;
+    width: 100px;
+    height: auto;
+}
+
+#imgplaceholder4{
+    position: absolute;
+    left: 58%;
+    transform: translateX(-50%);
+    top: 38%;
+    width: 100px;
+    height: auto;
+}
+
+#imgplaceholder5{
+    position: absolute;
+    left: 58%;
+    transform: translateX(-50%);
+    top: 38%;
+    width: 100px;
+    height: auto;
+}
+
+#imgplaceholder6{
+    position: absolute;
+    left: 58%;
+    transform: translateX(-50%);
+    top: 22%;
+    width: 150px;
+    height: auto;
+}
+
+/**articles**/
+h2{
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+}
+
+.ingrediënts ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+}
+
+.ingrediëntsimg img{
+    width: 115px;
+    height: auto;
+    padding: 0.5em;
+}
+
+.ingrediënts article{
+    width: 265px;
+    height: 280px;
+    margin-left: 9em;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.ingrediënts article:nth-child(3){
+    width: 400px;
+    height: 280px;
+    margin-left: 5em;
+}
+
+.ingrediënts article:last-of-type{
+    background-color: #333333;
+    position: relative;
+    right: 100px;
+    top: 25px;
+    width: 300px;
+    height: 230px;
+    border-color: white;
+    border-width: 10px;
+    border-style: dotted;
+}
+
+.ingrediëntsimg section{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.ingrediëntsimg {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 20px;
+    column-gap: 550px;
+}
+
+button{
+    background-color: green;
+    color: white;
+    padding: 0.6em 1em;
+    font-size: 16px;
+    position: relative;
+    top: 160px;
+    left: 100px;
+    border-radius: 12px;
+    border-color: white;
+}
